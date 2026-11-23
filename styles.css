@@ -41,6 +41,7 @@ h3, p {
 
 a {
   color: #eef4ed;
+  text-decoration: none;
 }
 
 a:visited {
